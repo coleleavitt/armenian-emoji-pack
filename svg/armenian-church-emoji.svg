@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Armenian church emoji">
+  <defs>
+    <linearGradient id="tuff" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#d7a36f"/>
+      <stop offset="48%" stop-color="#b67648"/>
+      <stop offset="100%" stop-color="#74422e"/>
+    </linearGradient>
+    <linearGradient id="stoneLight" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#f0c18b"/>
+      <stop offset="100%" stop-color="#9f5e3e"/>
+    </linearGradient>
+    <linearGradient id="roof" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#9a4432"/>
+      <stop offset="100%" stop-color="#4a201b"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#24100b" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <ellipse cx="256" cy="462" rx="178" ry="24" fill="#25120c" opacity="0.22"/>
+  <g filter="url(#shadow)">
+    <path fill="url(#stoneLight)" d="M218 146h76l12 59H206l12-59Z"/>
+    <path fill="url(#roof)" d="M256 42 205 148h102L256 42Z"/>
+    <path fill="#f4c58f" opacity="0.5" d="M256 61 224 139h20l18-55 26 55h17L256 61Z"/>
+    <path fill="#f2c287" d="M250 23h12v40h-12z"/>
+    <path fill="#f2c287" d="M236 37h40v11h-40z"/>
+
+    <path fill="url(#tuff)" d="M140 222h232v207H140z"/>
+    <path fill="url(#stoneLight)" d="M108 262h70v167h-70z"/>
+    <path fill="url(#stoneLight)" d="M334 262h70v167h-70z"/>
+    <path fill="url(#roof)" d="M98 262 143 203l45 59H98Z"/>
+    <path fill="url(#roof)" d="M324 262l45-59 45 59h-90Z"/>
+    <path fill="#74422e" d="M128 295h31v134h-31z" opacity="0.62"/>
+    <path fill="#74422e" d="M353 295h31v134h-31z" opacity="0.62"/>
+
+    <path fill="#4b251d" d="M218 429V328c0-28 17-52 38-52s38 24 38 52v101h-76Z"/>
+    <path fill="#f3c48d" opacity="0.42" d="M234 423v-91c0-19 10-35 22-35s22 16 22 35v91h-44Z"/>
+    <path fill="#3e1d17" d="M243 338h26v91h-26z" opacity="0.48"/>
+
+    <path fill="#6e392b" d="M132 429h248v24H132z"/>
+    <g fill="#f3c48d" opacity="0.42">
+      <rect x="157" y="241" width="19" height="117" rx="9"/>
+      <rect x="336" y="241" width="19" height="117" rx="9"/>
+      <rect x="207" y="222" width="16" height="66" rx="8"/>
+      <rect x="289" y="222" width="16" height="66" rx="8"/>
+    </g>
+  </g>
+</svg>

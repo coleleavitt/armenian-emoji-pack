@@ -1,0 +1,20 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+msk="$(TZ=Europe/Moscow date '+%H:%M')"
+part="${1:-full}"
+
+case "$part" in
+    prefix)
+        printf 'MSK %s \U0001FAB7\U0001FABB Ангелина👸🏻' "$msk"
+        ;;
+    pomegranate)
+        printf '\U0001FAD2'
+        ;;
+    suffix)
+        printf '🍑🇦🇲⛪🪦🪈🗡🫔'
+        ;;
+    *)
+        printf 'MSK %s \U0001FAB7\U0001FABB Ангелина👸🏻\U0001FAD2🍑🇦🇲⛪🪦🪈🗡🫔' "$msk"
+        ;;
+esac

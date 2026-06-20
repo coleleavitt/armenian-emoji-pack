@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Khachkar emoji">
+  <defs>
+    <linearGradient id="stone" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#e4c093"/>
+      <stop offset="45%" stop-color="#b9784f"/>
+      <stop offset="100%" stop-color="#5d3528"/>
+    </linearGradient>
+    <linearGradient id="cross" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#fff0c8"/>
+      <stop offset="42%" stop-color="#f0b66d"/>
+      <stop offset="100%" stop-color="#572b21"/>
+    </linearGradient>
+    <filter id="shadow" x="-24%" y="-24%" width="148%" height="154%">
+      <feDropShadow dx="0" dy="13" stdDeviation="12" flood-color="#160c08" flood-opacity="0.34"/>
+    </filter>
+  </defs>
+
+  <ellipse cx="256" cy="466" rx="126" ry="24" fill="#160c08" opacity="0.28"/>
+  <g filter="url(#shadow)">
+    <path fill="url(#stone)" d="M144 106c0-47 38-86 86-86h52c48 0 86 39 86 86v323c0 19-15 34-34 34H178c-19 0-34-15-34-34V106Z"/>
+    <path fill="#f8d7a6" opacity="0.24" d="M178 106c0-29 24-53 53-53h50c29 0 53 24 53 53v319H178V106Z"/>
+    <path fill="#4b2a22" opacity="0.32" d="M334 98v330H178v-79c52-55 102-139 156-251Z"/>
+
+    <path fill="#3f211b" opacity="0.62" d="M235 82h42l8 82h69l-16 45h-55l16 166-43 50-43-50 16-166h-55l-16-45h69l8-82Z"/>
+    <path fill="url(#cross)" d="M242 73h28l8 102h71l-9 27h-65l14 151-33 39-33-39 14-151h-65l-9-27h71l8-102Z"/>
+    <path fill="#fff6dc" opacity="0.82" d="M249 91h14l5 93h54l-4 11h-55l10 132-17 22-17-22 10-132h-55l-4-11h54l5-93Z"/>
+
+    <g fill="none" stroke="#f7d397" stroke-linecap="round" stroke-width="13" opacity="0.86">
+      <path d="M192 301c21-20 43-31 64-31s43 11 64 31"/>
+      <path d="M203 345c35-27 71-27 106 0"/>
+    </g>
+    <g fill="#623428" opacity="0.72">
+      <circle cx="256" cy="52" r="9"/>
+      <circle cx="256" cy="433" r="10"/>
+      <circle cx="198" cy="258" r="9"/>
+      <circle cx="314" cy="258" r="9"/>
+    </g>
+  </g>
+</svg>

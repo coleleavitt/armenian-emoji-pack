@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Kindjal emoji">
+  <defs>
+    <linearGradient id="steel" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="34%" stop-color="#dce9f6"/>
+      <stop offset="68%" stop-color="#f7fbff"/>
+      <stop offset="100%" stop-color="#8fa6ba"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#fafdff"/>
+      <stop offset="100%" stop-color="#6f879b"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#ffe995"/>
+      <stop offset="54%" stop-color="#d79a30"/>
+      <stop offset="100%" stop-color="#7b4210"/>
+    </linearGradient>
+    <linearGradient id="grip" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#7b241c"/>
+      <stop offset="100%" stop-color="#2b1110"/>
+    </linearGradient>
+    <filter id="shadow" x="-22%" y="-22%" width="144%" height="148%">
+      <feDropShadow dx="0" dy="13" stdDeviation="12" flood-color="#080404" flood-opacity="0.38"/>
+    </filter>
+  </defs>
+
+  <ellipse cx="260" cy="454" rx="145" ry="23" fill="#080404" opacity="0.25"/>
+  <g transform="rotate(-39 256 256)" filter="url(#shadow)">
+    <path fill="#233240" opacity="0.74" d="M252 22c47 69 65 126 54 174-6 28-23 51-50 69-27-18-44-41-50-69-11-48 7-105 46-174Z"/>
+    <path fill="url(#steel)" d="M256 30c41 64 56 117 46 163-6 25-21 45-46 60-25-15-40-35-46-60-10-46 5-99 46-163Z"/>
+    <path fill="url(#edge)" d="M256 52c20 53 24 105 0 176-24-71-20-123 0-176Z"/>
+    <path fill="#ffffff" opacity="0.82" d="M247 57c-17 50-19 92-5 132 3 10 8 18 14 26-6-55-4-106 9-153-5-4-11-5-18-5Z"/>
+
+    <path fill="url(#gold)" d="M183 225c43-22 103-22 146 0 9 5 15 14 15 24 0 15-13 27-28 25-41-8-79-8-120 0-15 2-28-10-28-25 0-10 6-19 15-24Z"/>
+    <path fill="url(#grip)" d="M221 259h70v88c0 19-15 34-35 34s-35-15-35-34v-88Z"/>
+    <path fill="url(#gold)" d="M212 364h88v44h-88z"/>
+    <path fill="url(#gold)" d="M231 405h50c10 0 18 8 18 18s-8 18-18 18h-50c-10 0-18-8-18-18s8-18 18-18Z"/>
+    <path fill="#ffe995" opacity="0.82" d="M239 270h13v96c0 8-5 14-11 14-7 0-11-7-10-15l8-95Z"/>
+    <g fill="#ffe995">
+      <circle cx="238" cy="386" r="7"/>
+      <circle cx="274" cy="386" r="7"/>
+    </g>
+  </g>
+</svg>

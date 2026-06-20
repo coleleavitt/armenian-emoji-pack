@@ -1,0 +1,25 @@
+[custom.clock_prefix]
+disabled = false
+when = true
+command = "~/.local/bin/starship-clocks prefix"
+shell = ["bash", "--noprofile", "--norc"]
+style = "bold #ff4fd8"
+format = "[\\[](bold #00ff66)[$output]($style)"
+
+[custom.pomegranate]
+disabled = false
+when = true
+command = "~/.local/bin/starship-clocks pomegranate"
+shell = ["bash", "--noprofile", "--norc"]
+style = "bold #ff174d"
+format = "[$output]($style)"
+
+[custom.clock_suffix]
+disabled = false
+when = true
+command = "~/.local/bin/starship-clocks suffix"
+shell = ["bash", "--noprofile", "--norc"]
+style = "bold #ff4fd8"
+format = "[$output]($style)[\\]](bold #00ff66)"
+
+# right_format = "${custom.clock_prefix}${custom.pomegranate}${custom.clock_suffix}"

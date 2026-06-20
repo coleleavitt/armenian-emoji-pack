@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Duduk emoji">
+  <defs>
+    <linearGradient id="wood" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#efae57"/>
+      <stop offset="48%" stop-color="#b86722"/>
+      <stop offset="100%" stop-color="#673110"/>
+    </linearGradient>
+    <linearGradient id="reed" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#fff0b8"/>
+      <stop offset="55%" stop-color="#d99a39"/>
+      <stop offset="100%" stop-color="#8b4a18"/>
+    </linearGradient>
+    <filter id="shadow" x="-22%" y="-22%" width="144%" height="146%">
+      <feDropShadow dx="0" dy="13" stdDeviation="11" flood-color="#1a0c04" flood-opacity="0.34"/>
+    </filter>
+  </defs>
+  <ellipse cx="258" cy="431" rx="140" ry="23" fill="#1a0c04" opacity="0.24"/>
+  <g transform="rotate(-27 256 256)" filter="url(#shadow)">
+    <path fill="url(#reed)" d="M63 225c27-15 58-15 91 0v54c-33 15-64 15-91 0 9-18 9-36 0-54Z"/>
+    <path fill="#fff4c8" opacity="0.78" d="M74 238c20-7 42-6 67 2v16c-25-8-48-9-68-3-4-4-4-10 1-15Z"/>
+
+    <rect x="132" y="202" width="278" height="96" rx="48" fill="url(#wood)"/>
+    <path fill="#ffd184" opacity="0.58" d="M170 217h197c18 0 31 12 31 28 0 5-1 10-4 14-63-13-135-15-216-6-20 2-33-6-34-18-1-10 10-18 26-18Z"/>
+    <path fill="#5f2b0e" d="M384 204h39c22 0 40 18 40 46s-18 46-40 46h-39c15-27 15-65 0-92Z"/>
+
+    <g fill="#160a03">
+      <circle cx="211" cy="250" r="12"/>
+      <circle cx="254" cy="250" r="12"/>
+      <circle cx="297" cy="250" r="12"/>
+      <circle cx="340" cy="250" r="12"/>
+    </g>
+    <g fill="#ffd890" opacity="0.86">
+      <circle cx="211" cy="245" r="4"/>
+      <circle cx="254" cy="245" r="4"/>
+      <circle cx="297" cy="245" r="4"/>
+      <circle cx="340" cy="245" r="4"/>
+    </g>
+    <path fill="none" stroke="#ffd184" stroke-width="11" stroke-linecap="round" opacity="0.72" d="M175 221c68-12 136-10 204 4"/>
+    <path fill="none" stroke="#6d330e" stroke-width="8" stroke-linecap="round" opacity="0.52" d="M181 284c72-8 142-5 209 12"/>
+  </g>
+</svg>
